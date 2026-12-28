@@ -1,0 +1,6 @@
+{
+  "name": "KeyGuard",
+  "description": "Offline password strength checker with crack-time estimation, side-by-side comparison, security tips, and smart password strengthening suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

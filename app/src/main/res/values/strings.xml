@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">KeyGuard</string>
+    <string name="nav_check">Check</string>
+    <string name="nav_compare">Compare</string>
+    <string name="nav_suggest">Suggest</string>
+    <string name="badge_on_device">On-device only</string>
+    <string name="privacy_note">Passwords are analyzed locally in memory and never leave your device.</string>
+    <string name="hint_enter_password">Enter a password to inspect</string>
+    <string name="hint_password_a">Password A</string>
+    <string name="hint_password_b">Password B</string>
+    <string name="label_show_password">Show password</string>
+    <string name="label_hide_password">Hide password</string>
+    <string name="label_paste_password">Paste from clipboard</string>
+    <string name="label_clear_password">Clear password</string>
+    <string name="label_copy_password">Copy password</string>
+    <string name="label_swap_passwords">Swap passwords</string>
+    <string name="label_regenerate">Regenerate</string>
+    <string name="label_use_in_checker">Inspect</string>
+    <string name="label_send_to_compare">Compare</string>
+    <string name="msg_copied">Password copied to clipboard</string>
+    <string name="msg_clipboard_empty">Clipboard is empty</string>
+    <string name="msg_applied">Loaded into checker</string>
+    <string name="msg_sent_compare">Sent to compare slot</string>
+    <string name="msg_session_cleared">Session history cleared</string>
+</resources>
